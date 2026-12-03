@@ -1,0 +1,5 @@
+﻿posm_id,posm_name,unit,unit_cost,quota_tier1,quota_tier2,quota_tier3,available_qty,delivery_batch,warehouse_location
+POSM_STANDEE,Standee cuốn 0.8x2m (Khung nhôm),Cái,150000,2,2,1,450,Batch_2026_Q4,Kho Tổng Hà Nội & TP.HCM
+POSM_POSTER,Bộ Poster A3 / Khung tranh quầy,Bộ,80000,4,3,2,2800,Batch_2026_Q4,Kho Tổng Hà Nội & TP.HCM
+POSM_FLYER_PACK,Tờ rơi gói 500 tờ (Chương trình mới),Pack,65000,5,3,2,3500,Batch_2026_Q4,Kho Tổng Hà Nội & TP.HCM
+POSM_DANGLER,Dangler / Biển vẫy quầy giao dịch,Cái,35000,3,2,1,480,Batch_2026_Q4,Kho Tổng Hà Nội & TP.HCM

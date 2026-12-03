@@ -1,0 +1,13 @@
+{
+  "run_id": "RUN_20261203_234143",
+  "run_timestamp": "2026-12-03 23:41:43",
+  "total_raw_requests": 3240,
+  "valid_allocated_records": 3206,
+  "exception_records": 35,
+  "validation_coverage_pct": 100.0,
+  "rule_compliance_pct": 100.0,
+  "baseline_time_min": 240.0,
+  "automated_script_sec": 10.435,
+  "automated_total_time_min": 45.17,
+  "time_reduction_pct": 81.18
+}

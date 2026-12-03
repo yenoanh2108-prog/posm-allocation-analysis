@@ -1,0 +1,822 @@
+﻿branch_id,branch_name,region,tier,branch_type,is_active
+PGD001,Phòng Giao Dịch PGD001,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD002,Phòng Giao Dịch PGD002,Miền Nam,Tier 1,Ngõ / Hẻm,1
+PGD003,Phòng Giao Dịch PGD003,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD004,Phòng Giao Dịch PGD004,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD005,Phòng Giao Dịch PGD005,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD006,Phòng Giao Dịch PGD006,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD007,Phòng Giao Dịch PGD007,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD008,Phòng Giao Dịch PGD008,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD009,Phòng Giao Dịch PGD009,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD010,Phòng Giao Dịch PGD010,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD011,Phòng Giao Dịch PGD011,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD012,Phòng Giao Dịch PGD012,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD013,Phòng Giao Dịch PGD013,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD014,Phòng Giao Dịch PGD014,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD015,Phòng Giao Dịch PGD015,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD016,Phòng Giao Dịch PGD016,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD017,Phòng Giao Dịch PGD017,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD018,Phòng Giao Dịch PGD018,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD019,Phòng Giao Dịch PGD019,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD020,Phòng Giao Dịch PGD020,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD021,Phòng Giao Dịch PGD021,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD022,Phòng Giao Dịch PGD022,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD023,Phòng Giao Dịch PGD023,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD024,Phòng Giao Dịch PGD024,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD025,Phòng Giao Dịch PGD025,Miền Trung,Tier 1,Hub trung tâm,1
+PGD026,Phòng Giao Dịch PGD026,Miền Nam,Tier 2,Ngõ / Hẻm,0
+PGD027,Phòng Giao Dịch PGD027,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD028,Phòng Giao Dịch PGD028,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD029,Phòng Giao Dịch PGD029,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD030,Phòng Giao Dịch PGD030,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD031,Phòng Giao Dịch PGD031,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD032,Phòng Giao Dịch PGD032,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD033,Phòng Giao Dịch PGD033,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD034,Phòng Giao Dịch PGD034,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD035,Phòng Giao Dịch PGD035,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD036,Phòng Giao Dịch PGD036,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD037,Phòng Giao Dịch PGD037,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD038,Phòng Giao Dịch PGD038,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD039,Phòng Giao Dịch PGD039,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD040,Phòng Giao Dịch PGD040,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD041,Phòng Giao Dịch PGD041,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD042,Phòng Giao Dịch PGD042,Miền Trung,Tier 2,Hub trung tâm,1
+PGD043,Phòng Giao Dịch PGD043,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD044,Phòng Giao Dịch PGD044,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD045,Phòng Giao Dịch PGD045,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD046,Phòng Giao Dịch PGD046,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD047,Phòng Giao Dịch PGD047,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD048,Phòng Giao Dịch PGD048,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD049,Phòng Giao Dịch PGD049,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD050,Phòng Giao Dịch PGD050,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD051,Phòng Giao Dịch PGD051,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD052,Phòng Giao Dịch PGD052,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD053,Phòng Giao Dịch PGD053,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD054,Phòng Giao Dịch PGD054,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD055,Phòng Giao Dịch PGD055,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD056,Phòng Giao Dịch PGD056,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD057,Phòng Giao Dịch PGD057,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD058,Phòng Giao Dịch PGD058,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD059,Phòng Giao Dịch PGD059,Miền Bắc,Tier 1,Hub trung tâm,1
+PGD060,Phòng Giao Dịch PGD060,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD061,Phòng Giao Dịch PGD061,Miền Bắc,Tier 2,Hub trung tâm,1
+PGD062,Phòng Giao Dịch PGD062,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD063,Phòng Giao Dịch PGD063,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD064,Phòng Giao Dịch PGD064,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD065,Phòng Giao Dịch PGD065,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD066,Phòng Giao Dịch PGD066,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD067,Phòng Giao Dịch PGD067,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD068,Phòng Giao Dịch PGD068,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD069,Phòng Giao Dịch PGD069,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD070,Phòng Giao Dịch PGD070,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD071,Phòng Giao Dịch PGD071,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD072,Phòng Giao Dịch PGD072,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD073,Phòng Giao Dịch PGD073,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD074,Phòng Giao Dịch PGD074,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD075,Phòng Giao Dịch PGD075,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD076,Phòng Giao Dịch PGD076,Miền Nam,Tier 2,Hub trung tâm,1
+PGD077,Phòng Giao Dịch PGD077,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD078,Phòng Giao Dịch PGD078,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD079,Phòng Giao Dịch PGD079,Miền Bắc,Tier 1,Hub trung tâm,1
+PGD080,Phòng Giao Dịch PGD080,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD081,Phòng Giao Dịch PGD081,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD082,Phòng Giao Dịch PGD082,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD083,Phòng Giao Dịch PGD083,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD084,Phòng Giao Dịch PGD084,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD085,Phòng Giao Dịch PGD085,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD086,Phòng Giao Dịch PGD086,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD087,Phòng Giao Dịch PGD087,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD088,Phòng Giao Dịch PGD088,Miền Trung,Tier 2,Hub trung tâm,1
+PGD089,Phòng Giao Dịch PGD089,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD090,Phòng Giao Dịch PGD090,Miền Trung,Tier 2,Ngõ / Hẻm,0
+PGD091,Phòng Giao Dịch PGD091,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD092,Phòng Giao Dịch PGD092,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD093,Phòng Giao Dịch PGD093,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD094,Phòng Giao Dịch PGD094,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD095,Phòng Giao Dịch PGD095,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD096,Phòng Giao Dịch PGD096,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD097,Phòng Giao Dịch PGD097,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD098,Phòng Giao Dịch PGD098,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD099,Phòng Giao Dịch PGD099,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD100,Phòng Giao Dịch PGD100,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD101,Phòng Giao Dịch PGD101,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD102,Phòng Giao Dịch PGD102,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD103,Phòng Giao Dịch PGD103,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD104,Phòng Giao Dịch PGD104,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD105,Phòng Giao Dịch PGD105,Miền Nam,Tier 2,Mặt tiền phố lớn,0
+PGD106,Phòng Giao Dịch PGD106,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD107,Phòng Giao Dịch PGD107,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD108,Phòng Giao Dịch PGD108,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD109,Phòng Giao Dịch PGD109,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD110,Phòng Giao Dịch PGD110,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD111,Phòng Giao Dịch PGD111,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD112,Phòng Giao Dịch PGD112,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD113,Phòng Giao Dịch PGD113,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD114,Phòng Giao Dịch PGD114,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD115,Phòng Giao Dịch PGD115,Miền Trung,Tier 1,Hub trung tâm,0
+PGD116,Phòng Giao Dịch PGD116,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD117,Phòng Giao Dịch PGD117,Miền Nam,Tier 1,Hub trung tâm,1
+PGD118,Phòng Giao Dịch PGD118,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD119,Phòng Giao Dịch PGD119,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD120,Phòng Giao Dịch PGD120,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD121,Phòng Giao Dịch PGD121,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD122,Phòng Giao Dịch PGD122,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD123,Phòng Giao Dịch PGD123,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD124,Phòng Giao Dịch PGD124,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD125,Phòng Giao Dịch PGD125,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD126,Phòng Giao Dịch PGD126,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD127,Phòng Giao Dịch PGD127,Miền Nam,Tier 1,Ngõ / Hẻm,1
+PGD128,Phòng Giao Dịch PGD128,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD129,Phòng Giao Dịch PGD129,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD130,Phòng Giao Dịch PGD130,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD131,Phòng Giao Dịch PGD131,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD132,Phòng Giao Dịch PGD132,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD133,Phòng Giao Dịch PGD133,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD134,Phòng Giao Dịch PGD134,Miền Bắc,Tier 3,Hub trung tâm,1
+PGD135,Phòng Giao Dịch PGD135,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD136,Phòng Giao Dịch PGD136,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD137,Phòng Giao Dịch PGD137,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD138,Phòng Giao Dịch PGD138,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD139,Phòng Giao Dịch PGD139,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD140,Phòng Giao Dịch PGD140,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD141,Phòng Giao Dịch PGD141,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD142,Phòng Giao Dịch PGD142,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD143,Phòng Giao Dịch PGD143,Miền Trung,Tier 2,Mặt tiền phố lớn,0
+PGD144,Phòng Giao Dịch PGD144,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD145,Phòng Giao Dịch PGD145,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD146,Phòng Giao Dịch PGD146,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD147,Phòng Giao Dịch PGD147,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD148,Phòng Giao Dịch PGD148,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD149,Phòng Giao Dịch PGD149,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD150,Phòng Giao Dịch PGD150,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD151,Phòng Giao Dịch PGD151,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD152,Phòng Giao Dịch PGD152,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD153,Phòng Giao Dịch PGD153,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD154,Phòng Giao Dịch PGD154,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD155,Phòng Giao Dịch PGD155,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD156,Phòng Giao Dịch PGD156,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD157,Phòng Giao Dịch PGD157,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD158,Phòng Giao Dịch PGD158,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD159,Phòng Giao Dịch PGD159,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD160,Phòng Giao Dịch PGD160,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD161,Phòng Giao Dịch PGD161,Miền Bắc,Tier 2,Hub trung tâm,1
+PGD162,Phòng Giao Dịch PGD162,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD163,Phòng Giao Dịch PGD163,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD164,Phòng Giao Dịch PGD164,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD165,Phòng Giao Dịch PGD165,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD166,Phòng Giao Dịch PGD166,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD167,Phòng Giao Dịch PGD167,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD168,Phòng Giao Dịch PGD168,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD169,Phòng Giao Dịch PGD169,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD170,Phòng Giao Dịch PGD170,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD171,Phòng Giao Dịch PGD171,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD172,Phòng Giao Dịch PGD172,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD173,Phòng Giao Dịch PGD173,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD174,Phòng Giao Dịch PGD174,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD175,Phòng Giao Dịch PGD175,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD176,Phòng Giao Dịch PGD176,Miền Bắc,Tier 1,Hub trung tâm,1
+PGD177,Phòng Giao Dịch PGD177,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD178,Phòng Giao Dịch PGD178,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD179,Phòng Giao Dịch PGD179,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD180,Phòng Giao Dịch PGD180,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD181,Phòng Giao Dịch PGD181,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD182,Phòng Giao Dịch PGD182,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD183,Phòng Giao Dịch PGD183,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD184,Phòng Giao Dịch PGD184,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD185,Phòng Giao Dịch PGD185,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD186,Phòng Giao Dịch PGD186,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD187,Phòng Giao Dịch PGD187,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD188,Phòng Giao Dịch PGD188,Miền Trung,Tier 3,Hub trung tâm,1
+PGD189,Phòng Giao Dịch PGD189,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD190,Phòng Giao Dịch PGD190,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD191,Phòng Giao Dịch PGD191,Miền Bắc,Tier 2,Hub trung tâm,1
+PGD192,Phòng Giao Dịch PGD192,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD193,Phòng Giao Dịch PGD193,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD194,Phòng Giao Dịch PGD194,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD195,Phòng Giao Dịch PGD195,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD196,Phòng Giao Dịch PGD196,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD197,Phòng Giao Dịch PGD197,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD198,Phòng Giao Dịch PGD198,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD199,Phòng Giao Dịch PGD199,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD200,Phòng Giao Dịch PGD200,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD201,Phòng Giao Dịch PGD201,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD202,Phòng Giao Dịch PGD202,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD203,Phòng Giao Dịch PGD203,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD204,Phòng Giao Dịch PGD204,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD205,Phòng Giao Dịch PGD205,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD206,Phòng Giao Dịch PGD206,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD207,Phòng Giao Dịch PGD207,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD208,Phòng Giao Dịch PGD208,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD209,Phòng Giao Dịch PGD209,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD210,Phòng Giao Dịch PGD210,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD211,Phòng Giao Dịch PGD211,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD212,Phòng Giao Dịch PGD212,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD213,Phòng Giao Dịch PGD213,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD214,Phòng Giao Dịch PGD214,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD215,Phòng Giao Dịch PGD215,Miền Nam,Tier 1,Ngõ / Hẻm,1
+PGD216,Phòng Giao Dịch PGD216,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD217,Phòng Giao Dịch PGD217,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD218,Phòng Giao Dịch PGD218,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD219,Phòng Giao Dịch PGD219,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD220,Phòng Giao Dịch PGD220,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD221,Phòng Giao Dịch PGD221,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD222,Phòng Giao Dịch PGD222,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD223,Phòng Giao Dịch PGD223,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD224,Phòng Giao Dịch PGD224,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD225,Phòng Giao Dịch PGD225,Miền Bắc,Tier 3,Hub trung tâm,1
+PGD226,Phòng Giao Dịch PGD226,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD227,Phòng Giao Dịch PGD227,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD228,Phòng Giao Dịch PGD228,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD229,Phòng Giao Dịch PGD229,Miền Nam,Tier 3,Mặt tiền phố lớn,0
+PGD230,Phòng Giao Dịch PGD230,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD231,Phòng Giao Dịch PGD231,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD232,Phòng Giao Dịch PGD232,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD233,Phòng Giao Dịch PGD233,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD234,Phòng Giao Dịch PGD234,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD235,Phòng Giao Dịch PGD235,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD236,Phòng Giao Dịch PGD236,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD237,Phòng Giao Dịch PGD237,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD238,Phòng Giao Dịch PGD238,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD239,Phòng Giao Dịch PGD239,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD240,Phòng Giao Dịch PGD240,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD241,Phòng Giao Dịch PGD241,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD242,Phòng Giao Dịch PGD242,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD243,Phòng Giao Dịch PGD243,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD244,Phòng Giao Dịch PGD244,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD245,Phòng Giao Dịch PGD245,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD246,Phòng Giao Dịch PGD246,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD247,Phòng Giao Dịch PGD247,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD248,Phòng Giao Dịch PGD248,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD249,Phòng Giao Dịch PGD249,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD250,Phòng Giao Dịch PGD250,Miền Nam,Tier 2,Hub trung tâm,1
+PGD251,Phòng Giao Dịch PGD251,Miền Bắc,Tier 2,Mặt tiền phố lớn,0
+PGD252,Phòng Giao Dịch PGD252,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD253,Phòng Giao Dịch PGD253,Miền Nam,Tier 1,Ngõ / Hẻm,1
+PGD254,Phòng Giao Dịch PGD254,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD255,Phòng Giao Dịch PGD255,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD256,Phòng Giao Dịch PGD256,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD257,Phòng Giao Dịch PGD257,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD258,Phòng Giao Dịch PGD258,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD259,Phòng Giao Dịch PGD259,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD260,Phòng Giao Dịch PGD260,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD261,Phòng Giao Dịch PGD261,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD262,Phòng Giao Dịch PGD262,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD263,Phòng Giao Dịch PGD263,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD264,Phòng Giao Dịch PGD264,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD265,Phòng Giao Dịch PGD265,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD266,Phòng Giao Dịch PGD266,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD267,Phòng Giao Dịch PGD267,Miền Nam,Tier 2,Hub trung tâm,1
+PGD268,Phòng Giao Dịch PGD268,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD269,Phòng Giao Dịch PGD269,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD270,Phòng Giao Dịch PGD270,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD271,Phòng Giao Dịch PGD271,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD272,Phòng Giao Dịch PGD272,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD273,Phòng Giao Dịch PGD273,Miền Nam,Tier 2,Hub trung tâm,1
+PGD274,Phòng Giao Dịch PGD274,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD275,Phòng Giao Dịch PGD275,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD276,Phòng Giao Dịch PGD276,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD277,Phòng Giao Dịch PGD277,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD278,Phòng Giao Dịch PGD278,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD279,Phòng Giao Dịch PGD279,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD280,Phòng Giao Dịch PGD280,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD281,Phòng Giao Dịch PGD281,Miền Nam,Tier 1,Ngõ / Hẻm,1
+PGD282,Phòng Giao Dịch PGD282,Miền Bắc,Tier 3,Mặt tiền phố lớn,0
+PGD283,Phòng Giao Dịch PGD283,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD284,Phòng Giao Dịch PGD284,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD285,Phòng Giao Dịch PGD285,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD286,Phòng Giao Dịch PGD286,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD287,Phòng Giao Dịch PGD287,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD288,Phòng Giao Dịch PGD288,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD289,Phòng Giao Dịch PGD289,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD290,Phòng Giao Dịch PGD290,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD291,Phòng Giao Dịch PGD291,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD292,Phòng Giao Dịch PGD292,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD293,Phòng Giao Dịch PGD293,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD294,Phòng Giao Dịch PGD294,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD295,Phòng Giao Dịch PGD295,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD296,Phòng Giao Dịch PGD296,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD297,Phòng Giao Dịch PGD297,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD298,Phòng Giao Dịch PGD298,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD299,Phòng Giao Dịch PGD299,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD300,Phòng Giao Dịch PGD300,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD301,Phòng Giao Dịch PGD301,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD302,Phòng Giao Dịch PGD302,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD303,Phòng Giao Dịch PGD303,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD304,Phòng Giao Dịch PGD304,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD305,Phòng Giao Dịch PGD305,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD306,Phòng Giao Dịch PGD306,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD307,Phòng Giao Dịch PGD307,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD308,Phòng Giao Dịch PGD308,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD309,Phòng Giao Dịch PGD309,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD310,Phòng Giao Dịch PGD310,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD311,Phòng Giao Dịch PGD311,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD312,Phòng Giao Dịch PGD312,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD313,Phòng Giao Dịch PGD313,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD314,Phòng Giao Dịch PGD314,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD315,Phòng Giao Dịch PGD315,Miền Nam,Tier 2,Hub trung tâm,1
+PGD316,Phòng Giao Dịch PGD316,Miền Nam,Tier 1,Ngõ / Hẻm,1
+PGD317,Phòng Giao Dịch PGD317,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD318,Phòng Giao Dịch PGD318,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD319,Phòng Giao Dịch PGD319,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD320,Phòng Giao Dịch PGD320,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD321,Phòng Giao Dịch PGD321,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD322,Phòng Giao Dịch PGD322,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD323,Phòng Giao Dịch PGD323,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD324,Phòng Giao Dịch PGD324,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD325,Phòng Giao Dịch PGD325,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD326,Phòng Giao Dịch PGD326,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD327,Phòng Giao Dịch PGD327,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD328,Phòng Giao Dịch PGD328,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD329,Phòng Giao Dịch PGD329,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD330,Phòng Giao Dịch PGD330,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD331,Phòng Giao Dịch PGD331,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD332,Phòng Giao Dịch PGD332,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD333,Phòng Giao Dịch PGD333,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD334,Phòng Giao Dịch PGD334,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD335,Phòng Giao Dịch PGD335,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD336,Phòng Giao Dịch PGD336,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD337,Phòng Giao Dịch PGD337,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD338,Phòng Giao Dịch PGD338,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD339,Phòng Giao Dịch PGD339,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD340,Phòng Giao Dịch PGD340,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD341,Phòng Giao Dịch PGD341,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD342,Phòng Giao Dịch PGD342,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD343,Phòng Giao Dịch PGD343,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD344,Phòng Giao Dịch PGD344,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD345,Phòng Giao Dịch PGD345,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD346,Phòng Giao Dịch PGD346,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD347,Phòng Giao Dịch PGD347,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD348,Phòng Giao Dịch PGD348,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD349,Phòng Giao Dịch PGD349,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD350,Phòng Giao Dịch PGD350,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD351,Phòng Giao Dịch PGD351,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD352,Phòng Giao Dịch PGD352,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD353,Phòng Giao Dịch PGD353,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD354,Phòng Giao Dịch PGD354,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD355,Phòng Giao Dịch PGD355,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD356,Phòng Giao Dịch PGD356,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD357,Phòng Giao Dịch PGD357,Miền Bắc,Tier 3,Hub trung tâm,1
+PGD358,Phòng Giao Dịch PGD358,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD359,Phòng Giao Dịch PGD359,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD360,Phòng Giao Dịch PGD360,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD361,Phòng Giao Dịch PGD361,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD362,Phòng Giao Dịch PGD362,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD363,Phòng Giao Dịch PGD363,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD364,Phòng Giao Dịch PGD364,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD365,Phòng Giao Dịch PGD365,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD366,Phòng Giao Dịch PGD366,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD367,Phòng Giao Dịch PGD367,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD368,Phòng Giao Dịch PGD368,Miền Nam,Tier 1,Ngõ / Hẻm,1
+PGD369,Phòng Giao Dịch PGD369,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD370,Phòng Giao Dịch PGD370,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD371,Phòng Giao Dịch PGD371,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD372,Phòng Giao Dịch PGD372,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD373,Phòng Giao Dịch PGD373,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD374,Phòng Giao Dịch PGD374,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD375,Phòng Giao Dịch PGD375,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD376,Phòng Giao Dịch PGD376,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD377,Phòng Giao Dịch PGD377,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD378,Phòng Giao Dịch PGD378,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD379,Phòng Giao Dịch PGD379,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD380,Phòng Giao Dịch PGD380,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD381,Phòng Giao Dịch PGD381,Miền Bắc,Tier 3,Hub trung tâm,1
+PGD382,Phòng Giao Dịch PGD382,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD383,Phòng Giao Dịch PGD383,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD384,Phòng Giao Dịch PGD384,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD385,Phòng Giao Dịch PGD385,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD386,Phòng Giao Dịch PGD386,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD387,Phòng Giao Dịch PGD387,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD388,Phòng Giao Dịch PGD388,Miền Bắc,Tier 2,Hub trung tâm,1
+PGD389,Phòng Giao Dịch PGD389,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD390,Phòng Giao Dịch PGD390,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD391,Phòng Giao Dịch PGD391,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD392,Phòng Giao Dịch PGD392,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD393,Phòng Giao Dịch PGD393,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD394,Phòng Giao Dịch PGD394,Miền Nam,Tier 3,Hub trung tâm,1
+PGD395,Phòng Giao Dịch PGD395,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD396,Phòng Giao Dịch PGD396,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD397,Phòng Giao Dịch PGD397,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD398,Phòng Giao Dịch PGD398,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD399,Phòng Giao Dịch PGD399,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD400,Phòng Giao Dịch PGD400,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD401,Phòng Giao Dịch PGD401,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD402,Phòng Giao Dịch PGD402,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD403,Phòng Giao Dịch PGD403,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD404,Phòng Giao Dịch PGD404,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD405,Phòng Giao Dịch PGD405,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD406,Phòng Giao Dịch PGD406,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD407,Phòng Giao Dịch PGD407,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD408,Phòng Giao Dịch PGD408,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD409,Phòng Giao Dịch PGD409,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD410,Phòng Giao Dịch PGD410,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD411,Phòng Giao Dịch PGD411,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD412,Phòng Giao Dịch PGD412,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD413,Phòng Giao Dịch PGD413,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD414,Phòng Giao Dịch PGD414,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD415,Phòng Giao Dịch PGD415,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD416,Phòng Giao Dịch PGD416,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD417,Phòng Giao Dịch PGD417,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD418,Phòng Giao Dịch PGD418,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD419,Phòng Giao Dịch PGD419,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD420,Phòng Giao Dịch PGD420,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD421,Phòng Giao Dịch PGD421,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD422,Phòng Giao Dịch PGD422,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD423,Phòng Giao Dịch PGD423,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD424,Phòng Giao Dịch PGD424,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD425,Phòng Giao Dịch PGD425,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD426,Phòng Giao Dịch PGD426,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD427,Phòng Giao Dịch PGD427,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD428,Phòng Giao Dịch PGD428,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD429,Phòng Giao Dịch PGD429,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD430,Phòng Giao Dịch PGD430,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD431,Phòng Giao Dịch PGD431,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD432,Phòng Giao Dịch PGD432,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD433,Phòng Giao Dịch PGD433,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD434,Phòng Giao Dịch PGD434,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD435,Phòng Giao Dịch PGD435,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD436,Phòng Giao Dịch PGD436,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD437,Phòng Giao Dịch PGD437,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD438,Phòng Giao Dịch PGD438,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD439,Phòng Giao Dịch PGD439,Miền Nam,Tier 1,Hub trung tâm,1
+PGD440,Phòng Giao Dịch PGD440,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD441,Phòng Giao Dịch PGD441,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD442,Phòng Giao Dịch PGD442,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD443,Phòng Giao Dịch PGD443,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD444,Phòng Giao Dịch PGD444,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD445,Phòng Giao Dịch PGD445,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD446,Phòng Giao Dịch PGD446,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD447,Phòng Giao Dịch PGD447,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD448,Phòng Giao Dịch PGD448,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD449,Phòng Giao Dịch PGD449,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD450,Phòng Giao Dịch PGD450,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD451,Phòng Giao Dịch PGD451,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD452,Phòng Giao Dịch PGD452,Miền Trung,Tier 3,Hub trung tâm,1
+PGD453,Phòng Giao Dịch PGD453,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD454,Phòng Giao Dịch PGD454,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD455,Phòng Giao Dịch PGD455,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD456,Phòng Giao Dịch PGD456,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD457,Phòng Giao Dịch PGD457,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD458,Phòng Giao Dịch PGD458,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD459,Phòng Giao Dịch PGD459,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD460,Phòng Giao Dịch PGD460,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD461,Phòng Giao Dịch PGD461,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD462,Phòng Giao Dịch PGD462,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD463,Phòng Giao Dịch PGD463,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD464,Phòng Giao Dịch PGD464,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD465,Phòng Giao Dịch PGD465,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD466,Phòng Giao Dịch PGD466,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD467,Phòng Giao Dịch PGD467,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD468,Phòng Giao Dịch PGD468,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD469,Phòng Giao Dịch PGD469,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD470,Phòng Giao Dịch PGD470,Miền Nam,Tier 1,Hub trung tâm,1
+PGD471,Phòng Giao Dịch PGD471,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD472,Phòng Giao Dịch PGD472,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD473,Phòng Giao Dịch PGD473,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD474,Phòng Giao Dịch PGD474,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD475,Phòng Giao Dịch PGD475,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD476,Phòng Giao Dịch PGD476,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD477,Phòng Giao Dịch PGD477,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD478,Phòng Giao Dịch PGD478,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD479,Phòng Giao Dịch PGD479,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD480,Phòng Giao Dịch PGD480,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD481,Phòng Giao Dịch PGD481,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD482,Phòng Giao Dịch PGD482,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD483,Phòng Giao Dịch PGD483,Miền Trung,Tier 1,Hub trung tâm,1
+PGD484,Phòng Giao Dịch PGD484,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD485,Phòng Giao Dịch PGD485,Miền Trung,Tier 3,Hub trung tâm,1
+PGD486,Phòng Giao Dịch PGD486,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD487,Phòng Giao Dịch PGD487,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD488,Phòng Giao Dịch PGD488,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD489,Phòng Giao Dịch PGD489,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD490,Phòng Giao Dịch PGD490,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD491,Phòng Giao Dịch PGD491,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD492,Phòng Giao Dịch PGD492,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD493,Phòng Giao Dịch PGD493,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD494,Phòng Giao Dịch PGD494,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD495,Phòng Giao Dịch PGD495,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD496,Phòng Giao Dịch PGD496,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD497,Phòng Giao Dịch PGD497,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD498,Phòng Giao Dịch PGD498,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD499,Phòng Giao Dịch PGD499,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD500,Phòng Giao Dịch PGD500,Miền Nam,Tier 1,Ngõ / Hẻm,1
+PGD501,Phòng Giao Dịch PGD501,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD502,Phòng Giao Dịch PGD502,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD503,Phòng Giao Dịch PGD503,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD504,Phòng Giao Dịch PGD504,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD505,Phòng Giao Dịch PGD505,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD506,Phòng Giao Dịch PGD506,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD507,Phòng Giao Dịch PGD507,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD508,Phòng Giao Dịch PGD508,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD509,Phòng Giao Dịch PGD509,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD510,Phòng Giao Dịch PGD510,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD511,Phòng Giao Dịch PGD511,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD512,Phòng Giao Dịch PGD512,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD513,Phòng Giao Dịch PGD513,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD514,Phòng Giao Dịch PGD514,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD515,Phòng Giao Dịch PGD515,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD516,Phòng Giao Dịch PGD516,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD517,Phòng Giao Dịch PGD517,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD518,Phòng Giao Dịch PGD518,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD519,Phòng Giao Dịch PGD519,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD520,Phòng Giao Dịch PGD520,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD521,Phòng Giao Dịch PGD521,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD522,Phòng Giao Dịch PGD522,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD523,Phòng Giao Dịch PGD523,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD524,Phòng Giao Dịch PGD524,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD525,Phòng Giao Dịch PGD525,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD526,Phòng Giao Dịch PGD526,Miền Trung,Tier 2,Hub trung tâm,1
+PGD527,Phòng Giao Dịch PGD527,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD528,Phòng Giao Dịch PGD528,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD529,Phòng Giao Dịch PGD529,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD530,Phòng Giao Dịch PGD530,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD531,Phòng Giao Dịch PGD531,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD532,Phòng Giao Dịch PGD532,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD533,Phòng Giao Dịch PGD533,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD534,Phòng Giao Dịch PGD534,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD535,Phòng Giao Dịch PGD535,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD536,Phòng Giao Dịch PGD536,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD537,Phòng Giao Dịch PGD537,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD538,Phòng Giao Dịch PGD538,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD539,Phòng Giao Dịch PGD539,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD540,Phòng Giao Dịch PGD540,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD541,Phòng Giao Dịch PGD541,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD542,Phòng Giao Dịch PGD542,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD543,Phòng Giao Dịch PGD543,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD544,Phòng Giao Dịch PGD544,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD545,Phòng Giao Dịch PGD545,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD546,Phòng Giao Dịch PGD546,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD547,Phòng Giao Dịch PGD547,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD548,Phòng Giao Dịch PGD548,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD549,Phòng Giao Dịch PGD549,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD550,Phòng Giao Dịch PGD550,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD551,Phòng Giao Dịch PGD551,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD552,Phòng Giao Dịch PGD552,Miền Nam,Tier 1,Ngõ / Hẻm,1
+PGD553,Phòng Giao Dịch PGD553,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD554,Phòng Giao Dịch PGD554,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD555,Phòng Giao Dịch PGD555,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD556,Phòng Giao Dịch PGD556,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD557,Phòng Giao Dịch PGD557,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD558,Phòng Giao Dịch PGD558,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD559,Phòng Giao Dịch PGD559,Miền Nam,Tier 2,Mặt tiền phố lớn,0
+PGD560,Phòng Giao Dịch PGD560,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD561,Phòng Giao Dịch PGD561,Miền Nam,Tier 1,Hub trung tâm,1
+PGD562,Phòng Giao Dịch PGD562,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD563,Phòng Giao Dịch PGD563,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD564,Phòng Giao Dịch PGD564,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD565,Phòng Giao Dịch PGD565,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD566,Phòng Giao Dịch PGD566,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD567,Phòng Giao Dịch PGD567,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD568,Phòng Giao Dịch PGD568,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD569,Phòng Giao Dịch PGD569,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD570,Phòng Giao Dịch PGD570,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD571,Phòng Giao Dịch PGD571,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD572,Phòng Giao Dịch PGD572,Miền Nam,Tier 1,Ngõ / Hẻm,1
+PGD573,Phòng Giao Dịch PGD573,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD574,Phòng Giao Dịch PGD574,Miền Trung,Tier 2,Hub trung tâm,1
+PGD575,Phòng Giao Dịch PGD575,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD576,Phòng Giao Dịch PGD576,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD577,Phòng Giao Dịch PGD577,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD578,Phòng Giao Dịch PGD578,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD579,Phòng Giao Dịch PGD579,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD580,Phòng Giao Dịch PGD580,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD581,Phòng Giao Dịch PGD581,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD582,Phòng Giao Dịch PGD582,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD583,Phòng Giao Dịch PGD583,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD584,Phòng Giao Dịch PGD584,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD585,Phòng Giao Dịch PGD585,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD586,Phòng Giao Dịch PGD586,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD587,Phòng Giao Dịch PGD587,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD588,Phòng Giao Dịch PGD588,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD589,Phòng Giao Dịch PGD589,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD590,Phòng Giao Dịch PGD590,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD591,Phòng Giao Dịch PGD591,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD592,Phòng Giao Dịch PGD592,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD593,Phòng Giao Dịch PGD593,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD594,Phòng Giao Dịch PGD594,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD595,Phòng Giao Dịch PGD595,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD596,Phòng Giao Dịch PGD596,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD597,Phòng Giao Dịch PGD597,Miền Nam,Tier 1,Ngõ / Hẻm,1
+PGD598,Phòng Giao Dịch PGD598,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD599,Phòng Giao Dịch PGD599,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD600,Phòng Giao Dịch PGD600,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD601,Phòng Giao Dịch PGD601,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD602,Phòng Giao Dịch PGD602,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD603,Phòng Giao Dịch PGD603,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD604,Phòng Giao Dịch PGD604,Miền Bắc,Tier 1,Hub trung tâm,1
+PGD605,Phòng Giao Dịch PGD605,Miền Bắc,Tier 3,Ngõ / Hẻm,0
+PGD606,Phòng Giao Dịch PGD606,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD607,Phòng Giao Dịch PGD607,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD608,Phòng Giao Dịch PGD608,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD609,Phòng Giao Dịch PGD609,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD610,Phòng Giao Dịch PGD610,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD611,Phòng Giao Dịch PGD611,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD612,Phòng Giao Dịch PGD612,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD613,Phòng Giao Dịch PGD613,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD614,Phòng Giao Dịch PGD614,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD615,Phòng Giao Dịch PGD615,Miền Nam,Tier 1,Ngõ / Hẻm,1
+PGD616,Phòng Giao Dịch PGD616,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD617,Phòng Giao Dịch PGD617,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD618,Phòng Giao Dịch PGD618,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD619,Phòng Giao Dịch PGD619,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD620,Phòng Giao Dịch PGD620,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD621,Phòng Giao Dịch PGD621,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD622,Phòng Giao Dịch PGD622,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD623,Phòng Giao Dịch PGD623,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD624,Phòng Giao Dịch PGD624,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD625,Phòng Giao Dịch PGD625,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD626,Phòng Giao Dịch PGD626,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD627,Phòng Giao Dịch PGD627,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD628,Phòng Giao Dịch PGD628,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD629,Phòng Giao Dịch PGD629,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD630,Phòng Giao Dịch PGD630,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD631,Phòng Giao Dịch PGD631,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD632,Phòng Giao Dịch PGD632,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD633,Phòng Giao Dịch PGD633,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD634,Phòng Giao Dịch PGD634,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD635,Phòng Giao Dịch PGD635,Miền Bắc,Tier 1,Hub trung tâm,1
+PGD636,Phòng Giao Dịch PGD636,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD637,Phòng Giao Dịch PGD637,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD638,Phòng Giao Dịch PGD638,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD639,Phòng Giao Dịch PGD639,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD640,Phòng Giao Dịch PGD640,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD641,Phòng Giao Dịch PGD641,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD642,Phòng Giao Dịch PGD642,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD643,Phòng Giao Dịch PGD643,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD644,Phòng Giao Dịch PGD644,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD645,Phòng Giao Dịch PGD645,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD646,Phòng Giao Dịch PGD646,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD647,Phòng Giao Dịch PGD647,Miền Trung,Tier 3,Hub trung tâm,1
+PGD648,Phòng Giao Dịch PGD648,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD649,Phòng Giao Dịch PGD649,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD650,Phòng Giao Dịch PGD650,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD651,Phòng Giao Dịch PGD651,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD652,Phòng Giao Dịch PGD652,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD653,Phòng Giao Dịch PGD653,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD654,Phòng Giao Dịch PGD654,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD655,Phòng Giao Dịch PGD655,Miền Bắc,Tier 2,Mặt tiền phố lớn,0
+PGD656,Phòng Giao Dịch PGD656,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD657,Phòng Giao Dịch PGD657,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD658,Phòng Giao Dịch PGD658,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD659,Phòng Giao Dịch PGD659,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD660,Phòng Giao Dịch PGD660,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD661,Phòng Giao Dịch PGD661,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD662,Phòng Giao Dịch PGD662,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD663,Phòng Giao Dịch PGD663,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD664,Phòng Giao Dịch PGD664,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD665,Phòng Giao Dịch PGD665,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD666,Phòng Giao Dịch PGD666,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD667,Phòng Giao Dịch PGD667,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD668,Phòng Giao Dịch PGD668,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD669,Phòng Giao Dịch PGD669,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD670,Phòng Giao Dịch PGD670,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD671,Phòng Giao Dịch PGD671,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD672,Phòng Giao Dịch PGD672,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD673,Phòng Giao Dịch PGD673,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD674,Phòng Giao Dịch PGD674,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD675,Phòng Giao Dịch PGD675,Miền Bắc,Tier 2,Hub trung tâm,1
+PGD676,Phòng Giao Dịch PGD676,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD677,Phòng Giao Dịch PGD677,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD678,Phòng Giao Dịch PGD678,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD679,Phòng Giao Dịch PGD679,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD680,Phòng Giao Dịch PGD680,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD681,Phòng Giao Dịch PGD681,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD682,Phòng Giao Dịch PGD682,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD683,Phòng Giao Dịch PGD683,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD684,Phòng Giao Dịch PGD684,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD685,Phòng Giao Dịch PGD685,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD686,Phòng Giao Dịch PGD686,Miền Trung,Tier 2,Hub trung tâm,1
+PGD687,Phòng Giao Dịch PGD687,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD688,Phòng Giao Dịch PGD688,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD689,Phòng Giao Dịch PGD689,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD690,Phòng Giao Dịch PGD690,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD691,Phòng Giao Dịch PGD691,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD692,Phòng Giao Dịch PGD692,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD693,Phòng Giao Dịch PGD693,Miền Trung,Tier 3,Ngõ / Hẻm,0
+PGD694,Phòng Giao Dịch PGD694,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD695,Phòng Giao Dịch PGD695,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD696,Phòng Giao Dịch PGD696,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD697,Phòng Giao Dịch PGD697,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD698,Phòng Giao Dịch PGD698,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD699,Phòng Giao Dịch PGD699,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD700,Phòng Giao Dịch PGD700,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD701,Phòng Giao Dịch PGD701,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD702,Phòng Giao Dịch PGD702,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD703,Phòng Giao Dịch PGD703,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD704,Phòng Giao Dịch PGD704,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD705,Phòng Giao Dịch PGD705,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD706,Phòng Giao Dịch PGD706,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD707,Phòng Giao Dịch PGD707,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD708,Phòng Giao Dịch PGD708,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD709,Phòng Giao Dịch PGD709,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD710,Phòng Giao Dịch PGD710,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD711,Phòng Giao Dịch PGD711,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD712,Phòng Giao Dịch PGD712,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD713,Phòng Giao Dịch PGD713,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD714,Phòng Giao Dịch PGD714,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD715,Phòng Giao Dịch PGD715,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD716,Phòng Giao Dịch PGD716,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD717,Phòng Giao Dịch PGD717,Miền Nam,Tier 1,Ngõ / Hẻm,1
+PGD718,Phòng Giao Dịch PGD718,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD719,Phòng Giao Dịch PGD719,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD720,Phòng Giao Dịch PGD720,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD721,Phòng Giao Dịch PGD721,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD722,Phòng Giao Dịch PGD722,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD723,Phòng Giao Dịch PGD723,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD724,Phòng Giao Dịch PGD724,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD725,Phòng Giao Dịch PGD725,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD726,Phòng Giao Dịch PGD726,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD727,Phòng Giao Dịch PGD727,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD728,Phòng Giao Dịch PGD728,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD729,Phòng Giao Dịch PGD729,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD730,Phòng Giao Dịch PGD730,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD731,Phòng Giao Dịch PGD731,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD732,Phòng Giao Dịch PGD732,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD733,Phòng Giao Dịch PGD733,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD734,Phòng Giao Dịch PGD734,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD735,Phòng Giao Dịch PGD735,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD736,Phòng Giao Dịch PGD736,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD737,Phòng Giao Dịch PGD737,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD738,Phòng Giao Dịch PGD738,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD739,Phòng Giao Dịch PGD739,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD740,Phòng Giao Dịch PGD740,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD741,Phòng Giao Dịch PGD741,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD742,Phòng Giao Dịch PGD742,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD743,Phòng Giao Dịch PGD743,Miền Nam,Tier 3,Ngõ / Hẻm,1
+PGD744,Phòng Giao Dịch PGD744,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD745,Phòng Giao Dịch PGD745,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD746,Phòng Giao Dịch PGD746,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD747,Phòng Giao Dịch PGD747,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD748,Phòng Giao Dịch PGD748,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD749,Phòng Giao Dịch PGD749,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD750,Phòng Giao Dịch PGD750,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD751,Phòng Giao Dịch PGD751,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD752,Phòng Giao Dịch PGD752,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD753,Phòng Giao Dịch PGD753,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD754,Phòng Giao Dịch PGD754,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD755,Phòng Giao Dịch PGD755,Miền Bắc,Tier 2,Ngõ / Hẻm,0
+PGD756,Phòng Giao Dịch PGD756,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD757,Phòng Giao Dịch PGD757,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD758,Phòng Giao Dịch PGD758,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD759,Phòng Giao Dịch PGD759,Miền Nam,Tier 2,Ngõ / Hẻm,0
+PGD760,Phòng Giao Dịch PGD760,Miền Nam,Tier 2,Ngõ / Hẻm,0
+PGD761,Phòng Giao Dịch PGD761,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD762,Phòng Giao Dịch PGD762,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD763,Phòng Giao Dịch PGD763,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD764,Phòng Giao Dịch PGD764,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD765,Phòng Giao Dịch PGD765,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD766,Phòng Giao Dịch PGD766,Miền Trung,Tier 1,Ngõ / Hẻm,1
+PGD767,Phòng Giao Dịch PGD767,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD768,Phòng Giao Dịch PGD768,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD769,Phòng Giao Dịch PGD769,Miền Bắc,Tier 2,Hub trung tâm,1
+PGD770,Phòng Giao Dịch PGD770,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD771,Phòng Giao Dịch PGD771,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD772,Phòng Giao Dịch PGD772,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD773,Phòng Giao Dịch PGD773,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD774,Phòng Giao Dịch PGD774,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD775,Phòng Giao Dịch PGD775,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD776,Phòng Giao Dịch PGD776,Miền Bắc,Tier 2,Hub trung tâm,1
+PGD777,Phòng Giao Dịch PGD777,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD778,Phòng Giao Dịch PGD778,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD779,Phòng Giao Dịch PGD779,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD780,Phòng Giao Dịch PGD780,Miền Trung,Tier 3,Mặt tiền phố lớn,1
+PGD781,Phòng Giao Dịch PGD781,Miền Nam,Tier 1,Mặt tiền phố lớn,1
+PGD782,Phòng Giao Dịch PGD782,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD783,Phòng Giao Dịch PGD783,Miền Bắc,Tier 2,Ngõ / Hẻm,1
+PGD784,Phòng Giao Dịch PGD784,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD785,Phòng Giao Dịch PGD785,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD786,Phòng Giao Dịch PGD786,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD787,Phòng Giao Dịch PGD787,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD788,Phòng Giao Dịch PGD788,Miền Bắc,Tier 3,Hub trung tâm,1
+PGD789,Phòng Giao Dịch PGD789,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD790,Phòng Giao Dịch PGD790,Miền Nam,Tier 2,Ngõ / Hẻm,1
+PGD791,Phòng Giao Dịch PGD791,Miền Bắc,Tier 3,Ngõ / Hẻm,1
+PGD792,Phòng Giao Dịch PGD792,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD793,Phòng Giao Dịch PGD793,Miền Trung,Tier 2,Hub trung tâm,1
+PGD794,Phòng Giao Dịch PGD794,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD795,Phòng Giao Dịch PGD795,Miền Bắc,Tier 2,Hub trung tâm,1
+PGD796,Phòng Giao Dịch PGD796,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD797,Phòng Giao Dịch PGD797,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD798,Phòng Giao Dịch PGD798,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD799,Phòng Giao Dịch PGD799,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD800,Phòng Giao Dịch PGD800,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD801,Phòng Giao Dịch PGD801,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD802,Phòng Giao Dịch PGD802,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD803,Phòng Giao Dịch PGD803,Miền Trung,Tier 2,Ngõ / Hẻm,1
+PGD804,Phòng Giao Dịch PGD804,Miền Trung,Tier 3,Ngõ / Hẻm,1
+PGD805,Phòng Giao Dịch PGD805,Miền Bắc,Tier 1,Mặt tiền phố lớn,1
+PGD806,Phòng Giao Dịch PGD806,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD807,Phòng Giao Dịch PGD807,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD808,Phòng Giao Dịch PGD808,Miền Nam,Tier 2,Mặt tiền phố lớn,1
+PGD809,Phòng Giao Dịch PGD809,Miền Trung,Tier 1,Mặt tiền phố lớn,1
+PGD810,Phòng Giao Dịch PGD810,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD811,Phòng Giao Dịch PGD811,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD812,Phòng Giao Dịch PGD812,Miền Nam,Tier 2,Hub trung tâm,1
+PGD813,Phòng Giao Dịch PGD813,Miền Bắc,Tier 2,Mặt tiền phố lớn,1
+PGD814,Phòng Giao Dịch PGD814,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD815,Phòng Giao Dịch PGD815,Miền Nam,Tier 3,Mặt tiền phố lớn,1
+PGD816,Phòng Giao Dịch PGD816,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD817,Phòng Giao Dịch PGD817,Miền Trung,Tier 2,Mặt tiền phố lớn,1
+PGD818,Phòng Giao Dịch PGD818,Miền Bắc,Tier 1,Ngõ / Hẻm,1
+PGD819,Phòng Giao Dịch PGD819,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD820,Phòng Giao Dịch PGD820,Miền Bắc,Tier 3,Mặt tiền phố lớn,1
+PGD050,Phòng Giao Dịch PGD050,Miền Bắc,Tier 3,Ngõ / Hẻm,1
